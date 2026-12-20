@@ -38,7 +38,7 @@
 <meta name="twitter:image" content="https://agnieszka-nowak.pl/og-obrazek.jpg">
 <meta name="author" content="Agnieszka Nowak">
 <link rel="apple-touch-icon" href="logo-an.png">
-<link rel="preload" as="image" href="agnieszka-wycinek.webp">
+<link rel="preload" as="image" href="agnieszka-portret-pion.jpg">
 <link rel="icon" type="image/png" href="logo-an.png">
 <meta name="theme-color" content="#FBF6EE">
 <!-- MIEJSCE NA KODY: Google Search Console (meta google-site-verification), Google Analytics 4, Microsoft Clarity, Bing Webmaster -->
@@ -105,9 +105,9 @@ html{scroll-behavior:smooth}
 .pas-morze::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#FBF6EE 0%,rgba(251,246,238,0) 22%,rgba(251,246,238,0) 55%,rgba(255,255,255,.92) 100%)}
 .pas-morze p{position:relative;margin:0;padding:0 24px 44px;text-align:center;color:#702648;font-size:clamp(26px,4vw,42px);line-height:1.25}
 .pas-morze p span{display:block;margin-top:12px;font-family:'Inter Tight',system-ui,sans-serif;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#4A3442}
-.karta-oddech{position:relative;margin:0;width:100%;max-width:300px;aspect-ratio:4 / 5;border-radius:150px 150px 28px 28px;overflow:hidden;border:3px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.18)}
-.karta-oddech img{display:block;width:100%;height:100%;object-fit:cover}
-.karta-oddech figcaption{position:absolute;left:0;right:0;bottom:0;padding:64px 0 22px;text-align:center;font-family:Lora,Georgia,serif;font-style:italic;font-weight:500;font-size:44px;line-height:1;color:#F6C448;background:linear-gradient(to top,rgba(62,22,54,.88),rgba(62,22,54,0))}
+.karta-oddech,.karta-foto{position:relative;margin:0;width:100%;max-width:300px;aspect-ratio:4 / 5;border-radius:150px 150px 28px 28px;overflow:hidden;border:3px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.18)}
+.karta-oddech img,.karta-foto img{display:block;width:100%;height:100%;object-fit:cover}
+.karta-oddech figcaption,.karta-foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:64px 0 22px;text-align:center;font-family:Lora,Georgia,serif;font-style:italic;font-weight:500;font-size:44px;line-height:1;color:#F6C448;background:linear-gradient(to top,rgba(62,22,54,.88),rgba(62,22,54,0))}
 .trojwymiar{position:relative;width:100%;aspect-ratio:4 / 5}
 .trojwymiar .kw{position:absolute;left:0;right:0;bottom:0;height:76%;background:#F6C448;border-radius:28px;overflow:hidden;container-type:inline-size}
 .trojwymiar .kw b{position:absolute;left:0;right:0;top:6%;text-align:center;font-family:Lora,Georgia,serif;font-weight:600;color:#702648;line-height:.9;font-size:25cqw;letter-spacing:-.02em}
@@ -169,6 +169,9 @@ section[id]{padding-left:20px!important;padding-right:20px!important}
 #na-zywo>div{padding:76px 20px!important}
 .pas-morze{margin-top:76px}
 }
+.karta-foto{max-width:420px}
+.moje-zdjecie.karta-foto figcaption{font-size:36px}
+.karta-foto .chip-foto{position:absolute;left:50%;transform:translateX(-50%);top:18px;background:#fff;color:#702648;font-size:15px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap}
 /* PARALAKSA */
 .pas-morze{overflow:hidden;background:none!important}
 .pas-morze .par{position:absolute;left:0;right:0;top:-20%;bottom:-20%;background:url(tlo-morze.jpg) center 55%/cover no-repeat;will-change:transform;z-index:0}
@@ -223,11 +226,7 @@ header{background:#FBF6EE!important}
         <a href="#za-granica" style="border:1px solid rgba(112,38,72,.45);color:#4A3442;text-decoration:none;padding:18px 30px;border-radius:999px;font-size:18px">Dla kogo są zajęcia</a>
       </div>
     </div>
-    <div class="moje-zdjecie" style="flex:1 1 340px;max-width:440px;width:100%;aspect-ratio:4 / 5;position:relative;align-self:flex-end">
-      <div style="position:absolute;left:0;right:0;bottom:0;height:80%;background:#F6C448;border-radius:28px;overflow:hidden;container-type:inline-size" aria-hidden="true"><div style="position:absolute;left:0;right:0;top:5%;text-align:center;font-family:Lora,Georgia,serif;font-weight:600;color:#702648;line-height:.9;font-size:19cqw;letter-spacing:-.02em">Agnieszka<br><i style="font-weight:500">Nowak</i></div></div>
-      <img src="agnieszka-wycinek.webp" fetchpriority="high" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="563" height="1000" style="position:absolute;left:50%;transform:translateX(-50%);bottom:0;height:84%;width:auto;max-width:none;filter:drop-shadow(0 10px 24px rgba(112,38,72,.25))">
-      <div style="position:absolute;left:16px;bottom:16px;background:#fff;color:#702648;font-size:15px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12)">Twoja nauczycielka jogi</div>
-    </div>
+    <figure class="moje-zdjecie karta-foto" style="flex:1 1 340px;align-self:flex-end"><img src="agnieszka-portret-pion.jpg" fetchpriority="high" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="800" height="1068" style="object-position:center 20%"><figcaption>Agnieszka Nowak</figcaption></figure>
   </div>
 </header>
 
@@ -460,11 +459,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
   <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczymy online, a w Polsce <span style="font-style:italic;color:#702648">spotkajmy się</span> na żywo.</h2>
   <p style="margin:0;max-width:780px;color:#6E5A66">Przyjeżdżasz na święta, wakacje albo w odwiedziny do rodziny? Zapraszam do mojej szkoły w Koszalinie i nad Bałtyk. Napisz wcześniej, zarezerwuję Ci miejsce.</p>
   </div>
-  <div class="trojwymiar" style="flex:1 1 320px;max-width:420px;margin:0 auto;aspect-ratio:1 / 1">
-    <div class="kw sliwka" aria-hidden="true" style="height:74%"><b style="text-align:left;padding-left:7%;top:8%;font-size:27cqw">Gongi</b></div>
-    <img src="gong-wycinek.webp" loading="lazy" alt="Agnieszka Nowak gra na gongu" width="562" height="869" style="left:64%;height:100%">
-    <span class="podpis">Koncerty gongów</span>
-  </div>
+  <figure class="karta-foto" style="flex:1 1 320px;margin:0 auto"><img src="agnieszka-przy-gongu.jpg" loading="lazy" alt="Agnieszka Nowak gra na gongu podczas koncertu" width="600" height="800" style="object-position:center 30%"><span class="chip-foto">Koncerty gongów</span><figcaption>Gongi</figcaption></figure>
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px">
     <article style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:30px 26px 26px;display:flex;flex-direction:column;gap:22px">
