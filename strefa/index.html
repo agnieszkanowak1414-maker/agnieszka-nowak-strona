@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#FBF6EE">
 <link rel="icon" type="image/png" href="/logo-an.png">
 <link rel="apple-touch-icon" href="/logo-an.png">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&amp;family=Inter+Tight:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&amp;family=Inter+Tight:wght@300;400;600;800&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:radial-gradient(1000px 500px at 85% -10%,rgba(217,168,74,.12),transparent 60%),#FBF6EE;color:#4A3442;font:20px/1.6 'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 main{max-width:760px;margin:0 auto;padding:36px 20px 90px}
@@ -42,12 +42,17 @@ iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;display:block}
 ul.ogl{list-style:none;margin:0;padding:0}ul.ogl li{padding:12px 0;border-bottom:1px solid #EADCE5}ul.ogl li:last-child{border:0}
 .wyl{font:inherit;font-size:17px;background:none;border:0;color:#6E5A66;text-decoration:underline;cursor:pointer;padding:0}
 footer{margin-top:70px;color:#6E5A66;font-size:17px;border-top:1px solid rgba(217,168,74,.3);padding-top:24px}
+.logo{font-family:'Inter Tight',system-ui,sans-serif!important;white-space:nowrap}
+.napis-tekst{position:relative;isolation:isolate;padding:.06em .32em .1em .24em}
+.napis-tekst::before{content:"";position:absolute;z-index:-1;inset:0;background:#FBE3A0;transform:skewX(-10deg);border-radius:4px}
+.napis-imie{font-weight:800;letter-spacing:-.04em;color:#702648}
+.napis-nazwisko{font-weight:300;text-transform:uppercase;letter-spacing:.02em;color:#9C7319;margin-left:.2em}
 </style>
 </head>
 <body>
 <main>
 <div class="top">
-  <a class="logo" href="/"><img src="/logo-kulka.svg" alt="" aria-hidden="true" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i>Nowak</i></a>
+  <a class="logo" href="/"><img src="/logo-kulka.svg" alt="" aria-hidden="true" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px"><span class="napis-tekst"><span class="napis-imie">agnieszka</span><span class="napis-nazwisko">Nowak</span></span></a>
   <button type="button" class="wyl" id="wyloguj" hidden>Wyloguj</button>
 </div>
 
