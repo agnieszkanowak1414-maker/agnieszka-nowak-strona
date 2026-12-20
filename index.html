@@ -101,6 +101,16 @@ html{scroll-behavior:smooth}
 @media (max-width:800px){.band{min-height:clamp(380px,64vh,560px)}}
 @media (prefers-reduced-motion: reduce){.kb,.floaty{animation:none}.reveal{opacity:1;transform:none;transition:none}article:hover,.lift:hover{transform:none}.band{background-attachment:scroll}}
 .nakladka{background:linear-gradient(90deg,#FBF6EE 0%,rgba(251,246,238,.97) 50%,rgba(251,246,238,0) 64%)!important}
+.pas-morze{position:relative;min-height:clamp(320px,52vh,520px);display:flex;align-items:flex-end;justify-content:center;background:url(tlo-morze.jpg) center 55%/cover no-repeat;margin-top:90px}
+.pas-morze::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#FBF6EE 0%,rgba(251,246,238,0) 22%,rgba(251,246,238,0) 55%,rgba(255,255,255,.92) 100%)}
+.pas-morze p{position:relative;margin:0;padding:0 24px 44px;text-align:center;color:#702648;font-size:clamp(26px,4vw,42px);line-height:1.25}
+.pas-morze p span{display:block;margin-top:12px;font-family:'Inter Tight',system-ui,sans-serif;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#4A3442}
+.trojwymiar{position:relative;width:100%;aspect-ratio:4 / 5}
+.trojwymiar .kw{position:absolute;left:0;right:0;bottom:0;height:76%;background:#F6C448;border-radius:28px;overflow:hidden;container-type:inline-size}
+.trojwymiar .kw b{position:absolute;left:0;right:0;top:6%;text-align:center;font-family:Lora,Georgia,serif;font-weight:600;color:#702648;line-height:.9;font-size:25cqw;letter-spacing:-.02em}
+.trojwymiar .kw.sliwka{background:#702648}.trojwymiar .kw.sliwka b{color:#F6C448;font-style:italic;font-weight:500}
+.trojwymiar img{position:absolute;left:50%;transform:translateX(-50%);bottom:0;height:90%;width:auto;max-width:none;filter:drop-shadow(0 10px 22px rgba(62,22,54,.28))}
+.trojwymiar .podpis{position:absolute;left:14px;bottom:14px;background:#fff;color:#702648;font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 header{background:#FBF6EE!important}
 @media (min-width:901px){header video.bgvid{left:auto!important;right:0!important;width:48%!important}}
 @media (max-width:900px){header .bgvid{display:none!important}}
@@ -335,6 +345,11 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
       </div>
 </section>
 
+<!-- PAS ZE ZDJĘCIEM -->
+<div class="pas-morze" role="img" aria-label="Zachód słońca nad Bałtykiem">
+  <p class="serif">„Ciało nie ma daty ważności,<br>ma tylko swoje tempo.”<span>Agnieszka Nowak</span></p>
+</div>
+
 <!-- DROGA -->
 <div style="background:#FFFFFF">
 <section id="droga" style="max-width:1240px;margin:0 auto;padding:120px 32px;display:flex;flex-wrap:wrap;gap:64px">
@@ -353,7 +368,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
     </div>
     <div id="wartosci" style="margin-top:26px">
       <p style="margin:0 0 14px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na czym mi zależy</p>
-      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez bólu, bez pośpiechu, bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li></ul>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez bólu, bez pośpiechu, bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li><li aria-hidden="false" style="display:flex;justify-content:center"><div class="trojwymiar" style="max-width:250px"><div class="kw" aria-hidden="true"><b>Oddech</b></div><img src="drzewo-wycinek.webp" loading="lazy" alt="Agnieszka Nowak w pozycji drzewa nad morzem" width="146" height="291" style="height:86%;filter:none"></div></li></ul>
     </div>
   </div>
 </section>
@@ -373,9 +388,18 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <!-- SARBINOWO -->
 <!-- GDY PRZYJEDZIESZ DO POLSKI -->
 <section id="w-polsce" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
+  <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;margin-bottom:36px">
+  <div style="flex:999 1 520px;min-width:0">
   <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Gdy przyjedziesz do Polski</p>
   <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczymy online, a w Polsce <span style="font-style:italic;color:#702648">spotkajmy się</span> na żywo.</h2>
-  <p style="margin:0 0 36px;max-width:780px;color:#6E5A66">Przyjeżdżasz na święta, wakacje albo w odwiedziny do rodziny? Zapraszam do mojej szkoły w Koszalinie i nad Bałtyk. Napisz wcześniej, zarezerwuję Ci miejsce.</p>
+  <p style="margin:0;max-width:780px;color:#6E5A66">Przyjeżdżasz na święta, wakacje albo w odwiedziny do rodziny? Zapraszam do mojej szkoły w Koszalinie i nad Bałtyk. Napisz wcześniej, zarezerwuję Ci miejsce.</p>
+  </div>
+  <div class="trojwymiar" style="flex:1 1 320px;max-width:420px;margin:0 auto;aspect-ratio:1 / 1">
+    <div class="kw sliwka" aria-hidden="true" style="height:74%"><b style="text-align:left;padding-left:7%;top:8%;font-size:27cqw">Gongi</b></div>
+    <img src="gong-wycinek.webp" loading="lazy" alt="Agnieszka Nowak gra na gongu" width="562" height="869" style="left:64%;height:100%">
+    <span class="podpis">Koncerty gongów</span>
+  </div>
+  </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px">
     <article style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px">
       <h3 class="serif" style="margin:0;font-size:25px;line-height:1.15">Gongi na wodzie</h3>
