@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak Ci się ćwiczyło? | Agnieszka Nowak</title>
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&amp;family=Inter+Tight:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#481B3E;color:#FCF8F4;font:18px/1.6 'Inter Tight',system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 22px 90px}
+h1{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:40px;line-height:1.1;margin:0 0 12px}
+form{background:#FCF8F4;color:#3E1636;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:12px;margin-top:28px}
+label.q{font-weight:600;margin-top:10px}
+textarea,select{font:inherit;font-size:17px;padding:14px 16px;border-radius:14px;border:1px solid #D3BCCD;color:#3E1636;background:#fff;width:100%;box-sizing:border-box}
+button{font:inherit;font-size:19px;font-weight:600;padding:17px;border-radius:999px;border:0;background:#D9A84A;color:#3E1636;cursor:pointer;margin-top:10px}
+.m{font-size:15px;color:#76546C}
+a{color:#D9A84A}
+</style>
+</head>
+<body>
+<main>
+<p><a href="/">← Strona główna</a></p>
+<h1>Jak Ci się ćwiczyło?</h1>
+<p style="color:#E1D2DE">Trzy krótkie pytania, minuta czasu. Ankieta jest anonimowa: nie pytam o imię ani o zdrowie. Dzięki Twoim odpowiedziom zajęcia będą jeszcze lepsze.</p>
+<form id="ankieta">
+  <label class="q" for="a1">1. Co Ci się najbardziej podobało?</label>
+  <textarea id="a1" name="podobalo" rows="3" maxlength="600"></textarea>
+  <label class="q" for="a2">2. Czego zabrakło albo co zmienić?</label>
+  <textarea id="a2" name="zabraklo" rows="3" maxlength="600"></textarea>
+  <label class="q" for="a3">3. Jaka pora zajęć pasuje Ci najbardziej?</label>
+  <select id="a3" name="pora"><option value="">Wybierz</option><option>Rano w tygodniu (8:00–10:00)</option><option>Przed południem w tygodniu (10:00–12:00)</option><option>Wieczorem w tygodniu (18:00–20:00)</option><option>Sobota rano</option><option>Niedziela rano</option><option>Pasuje mi obecna godzina</option></select>
+  <p class="m">Godziny według czasu w Twoim kraju. Nie wpisuj tu informacji o zdrowiu.</p>
+  <button type="submit">Wyślij</button>
+  <p id="ok" role="status" style="margin:0;font-weight:600;text-align:center"></p>
+</form>
+</main>
+<script>
+// ANKIETA: tu wklejamy adres formularza Google (…/formResponse) i numery pól entry.XXXX po założeniu formularza na koncie Agnieszki.
+var FORM={url:'', pola:{podobalo:'', zabraklo:'', pora:''}};
+document.getElementById('ankieta').addEventListener('submit',function(e){
+  e.preventDefault();
+  var ok=document.getElementById('ok');
+  if(!FORM.url){ ok.textContent='Ankieta ruszy razem z zajęciami w styczniu. Dziękuję!'; return; }
+  var d=new FormData();
+  for(var k in FORM.pola){ d.append(FORM.pola[k], document.querySelector('[name='+k+']').value); }
+  fetch(FORM.url,{method:'POST',mode:'no-cors',body:d}).then(function(){ ok.textContent='Dziękuję! Do zobaczenia na macie.'; e.target.reset(); },function(){ ok.textContent='Coś nie zadziałało. Spróbuj za chwilę.'; });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /strefa/
+
+Sitemap: https://agnieszka-nowak.pl/sitemap.xml

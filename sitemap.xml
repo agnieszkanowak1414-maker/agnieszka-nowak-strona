@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://agnieszka-nowak.pl/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <image:image><image:loc>https://agnieszka-nowak.pl/og-obrazek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/agnieszka-portret-pion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/droga-sala.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/zdrowy-kregoslup-60.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/silne-plecy-50.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/agnieszka-przy-gongu.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/gongi-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/basen-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://agnieszka-nowak.pl/basen-2.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://agnieszka-nowak.pl/polityka-prywatnosci.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://agnieszka-nowak.pl/regulamin.html</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+</urlset>
