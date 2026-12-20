@@ -48,7 +48,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;family=Lora:ital,wght@0,600;1,500&amp;family=Inter+Tight:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBF6EE}
-a{color:#702648}a:hover{color:#A8761C}
+a{color:#702648}a:hover{color:#702648}
 .serif{font-family:'Playfair Display',Georgia,serif;font-weight:400}
 @keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
@@ -100,8 +100,12 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 @media (max-width:800px){.band{min-height:clamp(380px,64vh,560px)}}
 @media (prefers-reduced-motion: reduce){.kb,.floaty{animation:none}.reveal{opacity:1;transform:none;transition:none}article:hover,.lift:hover{transform:none}.band{background-attachment:scroll}}
-.nakladka{background:linear-gradient(90deg,rgba(251,246,238,.94) 0%,rgba(251,246,238,.82) 42%,rgba(251,246,238,.3) 72%,rgba(251,246,238,.12) 100%)!important}
-@media (max-width:900px){.nakladka{background:linear-gradient(180deg,rgba(251,246,238,.9) 0%,rgba(251,246,238,.82) 55%,rgba(251,246,238,.35) 80%,rgba(251,246,238,.15) 100%)!important}}
+.nakladka{background:linear-gradient(90deg,#FBF6EE 0%,rgba(251,246,238,.97) 50%,rgba(251,246,238,0) 64%)!important}
+header{background:#FBF6EE!important}
+@media (min-width:901px){header video.bgvid{left:auto!important;right:0!important;width:48%!important}}
+@media (max-width:900px){header .bgvid{display:none!important}}
+.breathe{display:none}
+@media (max-width:900px){.nakladka{background:linear-gradient(180deg,#FBF6EE 0%,rgba(251,246,238,.97) 52%,rgba(251,246,238,0) 68%)!important}}
 </style>
 </head>
 <body>
@@ -112,7 +116,7 @@ html{scroll-behavior:smooth}
 <!-- HERO -->
 <nav class="topbar" aria-label="Menu strony" style="color:#4A3442">
     <div style="max-width:1240px;margin:0 auto;padding:12px 24px 0;display:flex;gap:16px;align-items:center;justify-content:space-between">
-      <a href="#top" style="color:#4A3442;text-decoration:none;display:flex;align-items:center"><span class="serif" style="font-size:clamp(22px,4vw,30px);white-space:nowrap"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="44" height="44" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i style="color:#A8761C">Nowak</i></span></a>
+      <a href="#top" style="color:#4A3442;text-decoration:none;display:flex;align-items:center"><span class="serif" style="font-size:clamp(22px,4vw,30px);white-space:nowrap"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="44" height="44" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i style="color:#702648">Nowak</i></span></a>
       <a href="#zapisy-online" style="background:#F6C448;color:#702648;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:600;white-space:nowrap">Zapisz się</a>
     </div>
     <div class="zakladki" style="max-width:1240px;margin:0 auto;padding:10px 24px 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none">
@@ -135,10 +139,10 @@ html{scroll-behavior:smooth}
   <div style="position:absolute;right:-60px;top:-20px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(112,38,72,.12)" class="breathe" aria-hidden="true"></div>
   <div id="top" style="max-width:1240px;margin:0 auto;padding:72px 32px 112px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-end;position:relative;z-index:1">
     <div class="rise" style="flex:999 1 560px;min-width:0">
-      <p style="margin:0 0 24px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Joga online po polsku · dla kobiet 50+ i seniorów 60+</p>
+      <p style="margin:0 0 24px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Joga online po polsku · dla kobiet 50+ i seniorów 60+</p>
       <h1 style="margin:0;font-size:clamp(44px,7vw,96px);line-height:1;font-weight:500;letter-spacing:-.03em">Joga online na <span class="serif gold" style="font-style:italic;font-weight:400">ból pleców</span>, zmęczenie i stres.</h1>
       <p style="margin:36px 0 0;max-width:600px;font-size:21px;color:#6E5A66">Bolą Cię plecy? Jesteś ciągle zmęczona, źle śpisz, nosisz w sobie stres? Ćwicz ze mną na żywo przez Zoom, z domu, w Polsce albo gdziekolwiek w Europie mieszkasz. Łagodnie, w małej grupie do 8 osób.</p>
-      <p style="margin:22px 0 0;font-size:18px;color:#A8761C;font-weight:600">Środa 10:00 (9:00 w UK i Irlandii) od 13 stycznia 2027 · od 60 zł / ok. 14 € / 12 £ · niedziela 50+: zapisy na listę</p>
+      <p style="margin:22px 0 0;font-size:18px;color:#702648;font-weight:600">Środa 10:00 (9:00 w UK i Irlandii) od 13 stycznia 2027 · od 60 zł / ok. 14 € / 12 £ · niedziela 50+: zapisy na listę</p>
       <p style="margin:14px 0 0;font-size:17px;color:#4A3442"><b>7500+</b> godzin na macie · <b>2000+</b> kobiet na zajęciach · <b>6 lat</b> z seniorami w UTW i klubach seniora</p>
       <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:32px">
         <a href="#zapisy-online" style="background:#F6C448;color:#702648;text-decoration:none;padding:18px 30px;border-radius:999px;font-weight:600;font-size:18px">Wybierz termin i zapisz się</a>
@@ -156,8 +160,8 @@ html{scroll-behavior:smooth}
 <!-- ZAPISY -->
 <section id="zapisy-online" style="padding:110px 32px 0">
   <div id="grafik" style="max-width:1240px;margin:0 auto">
-    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Grafik i zapis · od stycznia 2027</p>
-    <h2 class="serif reveal" style="margin:16px 0 12px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Grafik jogi online: <span style="font-style:italic;color:#A8761C">wybierz swój dzień</span></h2>
+    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Grafik i zapis · od stycznia 2027</p>
+    <h2 class="serif reveal" style="margin:16px 0 12px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Grafik jogi online: <span style="font-style:italic;color:#702648">wybierz swój dzień</span></h2>
     <p style="margin:0 0 24px;max-width:760px;color:#6E5A66;font-size:19px"><b>1.</b> Kliknij termin. <b>2.</b> Wybierz jedno spotkanie albo karnet. <b>3.</b> Zapłać kartą lub BLIKIEM. Link do Zooma dostaniesz ode mnie.</p>
     <p style="margin:0 0 24px;color:#6E5A66;font-size:16px">10:00 czasu polskiego (9:00 w UK i Irlandii). 60 minut. Najwyżej 8 osób w grupie.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px">
@@ -185,7 +189,7 @@ html{scroll-behavior:smooth}
       <button id="z-btn" type="button" style="font:inherit;font-size:19px;font-weight:600;padding:18px 22px;border-radius:999px;border:0;background:#F6C448;color:#702648;cursor:pointer;width:100%;margin-top:6px">Przejdź do płatności</button>
       <p style="margin:12px 0 0;font-size:16px;color:#76546C;text-align:center">Bezpieczna płatność Stripe: karta, BLIK, Apple Pay, Google Pay.</p>
     </div>
-    <p style="margin:24px 0 0;color:#6E5A66">Masz pytanie przed zapisem? <a href="https://wa.me/48667913931?text=Dzie%C5%84%20dobry%2C%20mam%20pytanie%20o%20zaj%C4%99cia%20online." target="_blank" rel="noopener" style="color:#A8761C">Napisz na WhatsApp</a> lub na <a href="mailto:dziendobry@agnieszka-nowak.pl" style="color:#A8761C">dziendobry@agnieszka-nowak.pl</a>.</p>
+    <p style="margin:24px 0 0;color:#6E5A66">Masz pytanie przed zapisem? <a href="https://wa.me/48667913931?text=Dzie%C5%84%20dobry%2C%20mam%20pytanie%20o%20zaj%C4%99cia%20online." target="_blank" rel="noopener" style="color:#702648">Napisz na WhatsApp</a> lub na <a href="mailto:dziendobry@agnieszka-nowak.pl" style="color:#702648">dziendobry@agnieszka-nowak.pl</a>.</p>
   </div>
 </section>
 <script>
@@ -202,8 +206,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 
 <!-- ZA GRANICA -->
 <section id="za-granica" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Z czym przychodzą do mnie kobiety</p>
-  <h2 class="serif reveal" style="margin:16px 0 24px;font-size:clamp(34px,6.5vw,58px);line-height:1.04;max-width:900px">Ból pleców, zmęczenie, bezsenność, stres? <span style="font-style:italic;color:#A8761C">Zacznijmy od ruchu.</span></h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Z czym przychodzą do mnie kobiety</p>
+  <h2 class="serif reveal" style="margin:16px 0 24px;font-size:clamp(34px,6.5vw,58px);line-height:1.04;max-width:900px">Ból pleców, zmęczenie, bezsenność, stres? <span style="font-style:italic;color:#702648">Zacznijmy od ruchu.</span></h2>
   <p style="margin:0 0 40px;max-width:780px;color:#6E5A66">Mieszkasz w Polsce, Anglii, Irlandii, Niemczech, Holandii czy Norwegii? Ćwiczysz ze mną na żywo z domu, po polsku, bez pośpiechu.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
       <article style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px">
@@ -221,9 +225,9 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
   </div>
 </section>
 
-<section id="na-zywo" style="background:linear-gradient(180deg,rgba(251,246,238,.92) 0%,rgba(251,246,238,.38) 30%,rgba(251,246,238,.5) 70%,rgba(251,246,238,.95) 100%),url(tlo-online.jpg) center/cover no-repeat #FBF6EE;color:#4A3442">
+<section id="na-zywo" style="background:#FFF4D6;color:#4A3442">
   <div style="max-width:1240px;margin:0 auto;padding:120px 32px">
-    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Na żywo online · po polsku · start w styczniu 2027</p>
+    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na żywo online · po polsku · start w styczniu 2027</p>
     <h2 class="serif reveal" style="margin:16px 0 24px;font-size:clamp(36px,7vw,64px);line-height:1.02;max-width:880px">Joga na zdrowy kręgosłup, na żywo z domu.</h2>
     <p style="margin:0 0 48px;max-width:760px;color:#4A3442">Łagodna joga na ból pleców, zmęczenie, bezsenność i stres. Dla kobiet 50+ i osób 60+ w Polsce, Anglii, Irlandii, Niemczech i w całej Europie. Ćwiczymy razem przez Zoom, w małej grupie do 8 osób. Widzę Cię na ekranie i poprawiam, tak jak w studiu.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px">
@@ -250,14 +254,14 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 
 <!-- JAK DOŁĄCZYĆ (Zoom) -->
 <section id="jak-dolaczyc" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Jak się połączymy</p>
-  <h2 class="serif reveal" style="margin:16px 0 24px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Joga online przez Zoom: dołączenie zajmie <span style="font-style:italic;color:#A8761C">minutę</span>.</h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Jak się połączymy</p>
+  <h2 class="serif reveal" style="margin:16px 0 24px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Joga online przez Zoom: dołączenie zajmie <span style="font-style:italic;color:#702648">minutę</span>.</h2>
   <p style="margin:0 0 32px;max-width:760px;color:#6E5A66">Ćwiczymy przez Zoom. To darmowy program na telefon, tablet lub komputer. Nie musisz zakładać konta. Wystarczy kliknąć link.</p>
   <ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
-    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#A8761C" class="serif">1</p><p style="margin:0;color:#3E1636"><b>Zainstaluj Zoom.</b> Na telefonie z App Store lub Google Play, na komputerze ze strony <a href="https://zoom.us/download" target="_blank" rel="noopener" style="color:#3E1636">zoom.us/download</a>.</p></li>
-    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#A8761C" class="serif">2</p><p style="margin:0;color:#3E1636"><b>Dostaniesz stały link</b> do swojej grupy, e-mailem lub na WhatsApp, zaraz po zapisie. Ten sam link działa co tydzień.</p></li>
-    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#A8761C" class="serif">3</p><p style="margin:0;color:#3E1636"><b>Kliknij link 5 minut przed zajęciami.</b> Wpuszczę Cię, przywitamy się i sprawdzimy, czy dobrze Cię widzę.</p></li>
-    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#A8761C" class="serif">4</p><p style="margin:0;color:#3E1636"><b>Postaw telefon bokiem</b>, ok. 2 metry od maty, żeby było widać całą sylwetkę. Przyda się mata, koc i poduszka.</p></li>
+    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#702648" class="serif">1</p><p style="margin:0;color:#3E1636"><b>Zainstaluj Zoom.</b> Na telefonie z App Store lub Google Play, na komputerze ze strony <a href="https://zoom.us/download" target="_blank" rel="noopener" style="color:#3E1636">zoom.us/download</a>.</p></li>
+    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#702648" class="serif">2</p><p style="margin:0;color:#3E1636"><b>Dostaniesz stały link</b> do swojej grupy, e-mailem lub na WhatsApp, zaraz po zapisie. Ten sam link działa co tydzień.</p></li>
+    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#702648" class="serif">3</p><p style="margin:0;color:#3E1636"><b>Kliknij link 5 minut przed zajęciami.</b> Wpuszczę Cię, przywitamy się i sprawdzimy, czy dobrze Cię widzę.</p></li>
+    <li style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><p style="margin:0 0 6px;font-size:34px;color:#702648" class="serif">4</p><p style="margin:0;color:#3E1636"><b>Postaw telefon bokiem</b>, ok. 2 metry od maty, żeby było widać całą sylwetkę. Przyda się mata, koc i poduszka.</p></li>
   </ol>
   <p style="margin:24px 0 0;color:#6E5A66">Pierwszy raz z Zoomem? Napisz na WhatsApp, a przed zajęciami zrobimy krótką próbę połączenia.</p>
 </section>
@@ -267,8 +271,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 
 <!-- KURSANTKI -->
 <section id="kursantki" style="max-width:1240px;margin:0 auto;padding:40px 32px 0">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Ćwiczą ze mną</p>
-  <h2 class="serif reveal" style="margin:16px 0 12px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Kobiety 60+, które <span style="font-style:italic;color:#A8761C">zaczęły ćwiczyć</span></h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Ćwiczą ze mną</p>
+  <h2 class="serif reveal" style="margin:16px 0 12px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Kobiety 60+, które <span style="font-style:italic;color:#702648">zaczęły ćwiczyć</span></h2>
   <p style="margin:0 0 28px;max-width:720px;color:#6E5A66">Panie 60+ z moich zajęć. Każda zaczynała od pierwszych zajęć. Dziś ćwiczą w swoim tempie, z uśmiechem i bez bólu. Przesuń zdjęcia w bok →</p>
   <div style="display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin"><img src="seniorki-6.jpg" alt="Uśmiechnięta seniorka w okularach podczas rozciągania na zajęciach jogi" width="600" height="750" loading="lazy" decoding="async" style="flex:0 0 auto;width:min(62vw,260px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start"><img src="seniorki-1.jpg" alt="Uśmiechnięta kursantka z białym pieskiem na macie do jogi" width="600" height="750" loading="lazy" decoding="async" style="flex:0 0 auto;width:min(62vw,260px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start"><img src="seniorki-4.jpg" alt="Seniorka rozciąga ramiona przy taśmach, joga na zdrowy kręgosłup" width="600" height="750" loading="lazy" decoding="async" style="flex:0 0 auto;width:min(62vw,260px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start"><img src="seniorki-7.jpg" alt="Seniorka w okularach rozciąga ramiona przy taśmach do jogi" width="600" height="750" loading="lazy" decoding="async" style="flex:0 0 auto;width:min(62vw,260px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start"><img src="seniorki-5.jpg" alt="Kursantka 60+ w skłonie bocznym przy taśmach" width="600" height="750" loading="lazy" decoding="async" style="flex:0 0 auto;width:min(62vw,260px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;scroll-snap-align:start"></div>
 </section>
@@ -278,8 +282,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 
 <!-- OPINIE: ukryte, dopóki lista OPINIE (skrypt na dole) jest pusta -->
 <section id="opinie" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Opinie</p>
-  <h2 class="serif" style="margin:16px 0 32px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Co mówią <span style="font-style:italic;color:#A8761C">kursantki</span></h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Opinie</p>
+  <h2 class="serif" style="margin:16px 0 32px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Co mówią <span style="font-style:italic;color:#702648">kursantki</span></h2>
   <p style="margin:-16px 0 28px;color:#6E5A66;font-size:17px">Opinie o moich zajęciach jogi w Koszalinie, ze szkoły Nataraja, którą prowadzę. W Google: 5,0 ★ (113 opinii).</p>
   <div id="opinie-lista" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
 <figure style="margin:0;background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><blockquote class="serif" style="margin:0;font-size:21px;line-height:1.45">„Zajęcia grupowe – zdrowy kręgosłup, prowadzone przez Panią Agnieszkę z ogromną uważnością i właściwym doborem ćwiczeń.”</blockquote><figcaption style="margin-top:14px;color:#76546C">M. P. · <a href="https://g.page/r/CYVsHOCaca1xEBM" target="_blank" rel="noopener" style="color:#76546C">opinia z Google o zajęciach z Agnieszką Nowak</a></figcaption></figure>
@@ -293,8 +297,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 </section>
 
 <section id="pytania" style="max-width:1000px;margin:0 auto;padding:110px 32px 40px">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Pytania</p>
-  <h2 class="serif reveal" style="margin:16px 0 32px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Pytania o ból pleców, sen i <span style="font-style:italic;color:#A8761C">zajęcia online</span></h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Pytania</p>
+  <h2 class="serif reveal" style="margin:16px 0 32px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Pytania o ból pleców, sen i <span style="font-style:italic;color:#702648">zajęcia online</span></h2>
   <div style="border-bottom:1px solid rgba(217,168,74,.45)">
       <details style="border-top:1px solid rgba(217,168,74,.45);padding:22px 0">
         <summary style="cursor:pointer;font-size:21px;font-weight:600;list-style-position:outside">Ciągle jestem zmęczona i źle śpię. Czy joga pomoże na bezsenność i stres?</summary>
@@ -332,10 +336,10 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 </section>
 
 <!-- DROGA -->
-<div style="background:linear-gradient(180deg,#FBF6EE 0%,rgba(251,246,238,.62) 18%,rgba(251,246,238,.7) 82%,#FBF6EE 100%),url(droga-tlo.jpg) center/cover no-repeat">
+<div style="background:#FFFFFF">
 <section id="droga" style="max-width:1240px;margin:0 auto;padding:120px 32px;display:flex;flex-wrap:wrap;gap:64px">
   <div style="flex:1 1 320px">
-    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Moja droga</p>
+    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Moja droga</p>
     <h2 class="serif reveal" style="margin:16px 0 0;font-size:clamp(36px,7vw,64px);line-height:1.02">Nie zaczynałam<br>jako ekspertka.</h2>
     <img src="droga-sala.jpg" alt="Joga w chustach w mojej szkole – ćwiczenie odwrócone, tu zaczęła się moja własna droga" width="640" height="800" loading="lazy" style="margin-top:36px;width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:160px 160px 18px 18px;border:2px solid #D9A84A;display:block">
   </div>
@@ -348,8 +352,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
       <div style="border-top:2px solid #D9A84A;padding-top:14px"><div class="serif" style="font-size:40px;line-height:1">6 lat</div><div style="font-size:16px;color:#6E5A66">pracy z seniorami: Uniwersytety Trzeciego Wieku i kluby seniora</div></div>
     </div>
     <div id="wartosci" style="margin-top:26px">
-      <p style="margin:0 0 14px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Na czym mi zależy</p>
-      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#A8761C">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#A8761C">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez bólu, bez pośpiechu, bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#A8761C">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#A8761C">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li></ul>
+      <p style="margin:0 0 14px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na czym mi zależy</p>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez bólu, bez pośpiechu, bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li></ul>
     </div>
   </div>
 </section>
@@ -357,7 +361,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 
 <!-- POWITANIE -->
 <section id="powitanie" style="max-width:1000px;margin:0 auto;padding:110px 32px 0;text-align:center">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Na powitanie</p>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na powitanie</p>
   <img src="agnieszka-portret-pion.jpg" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="800" height="1068" loading="lazy" style="display:block;width:min(260px,70vw);height:auto;margin:26px auto 0;border-radius:200px 200px 24px 24px;border:4px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.15)">
   <h2 class="serif reveal" style="margin:16px 0 28px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Dzień dobry, jestem Agnieszka</h2>
   <div id="powitanie-film" hidden style="max-width:640px;margin:0 auto 32px"></div>
@@ -369,8 +373,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <!-- SARBINOWO -->
 <!-- GDY PRZYJEDZIESZ DO POLSKI -->
 <section id="w-polsce" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Gdy przyjedziesz do Polski</p>
-  <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczymy online, a w Polsce <span style="font-style:italic;color:#A8761C">spotkajmy się</span> na żywo.</h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Gdy przyjedziesz do Polski</p>
+  <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczymy online, a w Polsce <span style="font-style:italic;color:#702648">spotkajmy się</span> na żywo.</h2>
   <p style="margin:0 0 36px;max-width:780px;color:#6E5A66">Przyjeżdżasz na święta, wakacje albo w odwiedziny do rodziny? Zapraszam do mojej szkoły w Koszalinie i nad Bałtyk. Napisz wcześniej, zarezerwuję Ci miejsce.</p>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px">
     <article style="background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px">
@@ -422,7 +426,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
       <h2 class="serif reveal" style="margin:18px 0 20px;font-size:clamp(36px,6.5vw,64px);line-height:1.02">Sarbinowo.<br><i class="gold">Joga nad Bałtykiem.</i></h2>
       <p style="margin:0 0 14px;color:#6E5A66">Kilka dni tylko dla siebie: poranna joga na plaży, spacery brzegiem morza, wieczorem oddech i dźwięk gongów. Małe grupy, spokojne tempo, wszystko po polsku.</p>
       <p style="margin:0 0 24px;color:#6E5A66">Przyjeżdżasz latem do Polski? Połącz wizytę u rodziny z wyjazdem dla siebie. Sarbinowo leży 20 km od Koszalina, dojazd z lotnisk w Gdańsku, Szczecinie i Poznaniu.</p>
-      <p style="margin:0 0 28px;font-size:19px;font-weight:600;color:#A8761C">Termin i cena: wkrótce · lato 2027</p>
+      <p style="margin:0 0 28px;font-size:19px;font-weight:600;color:#702648">Termin i cena: wkrótce · lato 2027</p>
       
     </div>
     <figure style="flex:1 1 380px;margin:0;border-radius:32px;position:relative"><img src="morze-trojkat.jpg" alt="Agnieszka Nowak w pozycji trójkąta na plaży nad Bałtykiem o zachodzie słońca – wyjazd z jogą nad morze do Sarbinowa" width="900" height="675" loading="lazy" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:32px"><figcaption style="position:absolute;left:16px;top:16px" class="chip">Bałtyk · zachód słońca</figcaption><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px"><img src="morze-drzewo.jpg" alt="Pozycja drzewa na wydmie nad morzem o zachodzie słońca" width="480" height="600" loading="lazy" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px"><img src="morze-wojownik.jpg" alt="Agnieszka Nowak w pozycji wojownika na plaży nad Bałtykiem" width="480" height="600" loading="lazy" style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px"></div></figure>
@@ -451,8 +455,8 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <!-- FAQ -->
 <!-- FILMY (YouTube) -->
 <section id="filmy" hidden style="max-width:1240px;margin:0 auto;padding:110px 32px 110px">
-  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#A8761C">Ćwicz ze mną z filmów</p>
-  <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczenia na ból pleców i stres: <span style="font-style:italic;color:#A8761C">krótkie filmy</span></h2>
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Ćwicz ze mną z filmów</p>
+  <h2 class="serif reveal" style="margin:16px 0 20px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Ćwiczenia na ból pleców i stres: <span style="font-style:italic;color:#702648">krótkie filmy</span></h2>
   <p style="margin:0 0 32px;max-width:760px;color:#6E5A66">Proste ćwiczenia po polsku na kręgosłup, oddech i dobry sen. Film włącza się dopiero po kliknięciu.</p>
   <div id="filmy-lista" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px"></div>
 </section>
@@ -504,7 +508,7 @@ var FILMY=[
 
 <footer style="background:#FBF6EE;color:#6E5A66;border-top:1px solid rgba(217,168,74,.35)">
   <div style="max-width:1240px;margin:0 auto;padding:56px 32px;display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center;font-size:16px">
-    <span style="color:#4A3442;font-size:22px;display:flex;align-items:center;gap:12px"><span><span class="serif" style="font-size:28px"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="44" height="44" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i style="color:#A8761C">Nowak</i></span><br><span style="font-size:15px;color:#6E5A66">Wszystko zaczyna się od jednego punktu.</span></span></span>
+    <span style="color:#4A3442;font-size:22px;display:flex;align-items:center;gap:12px"><span><span class="serif" style="font-size:28px"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="44" height="44" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i style="color:#702648">Nowak</i></span><br><span style="font-size:15px;color:#6E5A66">Wszystko zaczyna się od jednego punktu.</span></span></span>
     <div style="display:flex;flex-wrap:wrap;gap:20px 24px">
       <a href="https://wa.me/48667913931" style="color:#6E5A66">WhatsApp +48 667 913 931</a>
       <a href="mailto:dziendobry@agnieszka-nowak.pl" style="color:#6E5A66">dziendobry@agnieszka-nowak.pl</a>
