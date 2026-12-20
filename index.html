@@ -211,15 +211,13 @@ header{background:#FBF6EE!important}
 
 <!-- LICZBY -->
 <section class="liczby" aria-label="W liczbach"><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>7500+</b><span>godzin prowadzenia zajęć</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg><b>2000+</b><span>kobiet na moich zajęciach</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-2.5-8-6-8-10.5A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 8 2.5C20 15 16 18.5 12 21z"/></svg><b>6 lat</b><span>z seniorami w UTW i klubach seniora</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><b>5,0 ★</b><span>w Google (113 opinii)</span></div></section>
-<!-- ROLKA: wstaw plik rolka-gong.mp4 (pion 9:16, do 30 s); dźwięk włącza się po kliknięciu -->
+<!-- ROLKA: gdy będzie film rolka-gong.mp4 (pion, do 30 s), podmienić zdjęcie na film z dźwiękiem po kliknięciu -->
 <section class="rolka" id="rolka">
-  <button class="rolka-film" type="button" aria-label="Włącz film z dźwiękiem" onclick="(function(b){var v=b.querySelector('video');if(!v)return;v.muted=false;v.currentTime=0;v.play();var g=b.querySelector('.rolka-graj');if(g)g.remove();var d=b.querySelector('.rolka-dzwiek');if(d)d.remove();})(this)">
-    <video src="rolka-gong.mp4" poster="agnieszka-przy-gongu.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="rolka-graj"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#702648"/></svg></span><span class="rolka-dzwiek">🔊 Kliknij, włącz dźwięk</span>
-  </button>
+  <div class="rolka-film"><img src="agnieszka-przy-gongu.jpg" alt="Agnieszka Nowak gra na gongu" loading="lazy" width="750" height="1000"></div>
   <div>
-    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Poznaj mnie w 20 sekund</p>
+    <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Gongi i oddech</p>
     <h2 class="serif" style="margin:14px 0 16px;font-size:clamp(30px,5vw,46px);line-height:1.1">Posłuchaj, jak <span style="font-style:italic;color:#702648">brzmi spokój</span></h2>
-    <p style="margin:0 0 22px;font-size:18px;line-height:1.6;color:#4A3442">Dźwięk gongu wycisza głowę i rozluźnia ciało. Tak kończę wiele zajęć, także online. <strong style="font-weight:700;color:#3E1636">Włącz dźwięk i odetchnij razem ze mną.</strong></p>
+    <p style="margin:0 0 22px;font-size:18px;line-height:1.6;color:#4A3442">Dźwięk gongu wycisza głowę i rozluźnia ciało. Tak kończę wiele zajęć. <strong style="font-weight:700;color:#3E1636">Odetchnij razem ze mną.</strong></p>
     <a href="#zapisy-online" class="of-btn" style="display:inline-block;padding:15px 30px">Zobacz grafik zajęć</a>
   </div>
 </section>
