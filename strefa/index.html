@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strefa kursantki | Agnieszka Nowak</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#481B3E">
+<link rel="icon" type="image/png" href="/logo-an.png">
+<link rel="apple-touch-icon" href="/logo-an.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&amp;family=Inter+Tight:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:radial-gradient(1000px 500px at 85% -10%,rgba(217,168,74,.12),transparent 60%),#481B3E;color:#FCF8F4;font:20px/1.6 'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:36px 20px 90px}
+.serif,h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:400}
+h1{font-size:clamp(36px,8vw,52px);line-height:1.08;margin:18px 0 12px}
+h2{font-size:30px;line-height:1.15;margin:0 0 14px}
+h2 i,h1 i{color:#D9A84A}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:17px}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:24px;color:#FCF8F4;text-decoration:none}
+.logo i{color:#E8C46A}.dot{color:#E8C46A;margin-right:9px;text-shadow:0 0 12px rgba(246,210,120,.75)}
+.card{background:#FCF8F4;color:#3E1636;border-radius:26px;padding:26px;margin-top:22px}
+.card p{margin:0 0 10px}.card .m{color:#6A4A60;font-size:17px}
+.sec{margin-top:54px}
+.kicker{margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#D9A84A}
+.btn{display:block;text-align:center;font:inherit;font-size:21px;font-weight:600;padding:18px 22px;border-radius:999px;border:0;background:#D9A84A;color:#3E1636;text-decoration:none;cursor:pointer;margin-top:12px}
+button.btn{width:100%}input[type=checkbox]{accent-color:#702648}
+.btn:hover{background:#E8C46A;color:#3E1636}
+.btn.jasny{background:transparent;color:#3E1636;border:2px solid #D9A84A}
+.btn[aria-disabled="true"]{background:#E9DDE5;color:#6A4A60;cursor:default}
+input{font:inherit;font-size:22px;padding:16px 18px;border-radius:16px;border:2px solid #D3BCCD;color:#3E1636;background:#fff;width:100%;box-sizing:border-box}
+label{font-weight:600;display:block;margin-bottom:8px}
+.blad{color:#A0233F;font-weight:600;min-height:1.6em;margin-top:10px}
+a{color:#E8C46A}.card a{color:#702648}
+:focus-visible{outline:3px solid #D9A84A;outline-offset:3px}
+.film{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#3C1534}
+.film img{width:100%;height:100%;object-fit:cover;display:block}
+.film span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:#D9A84A;color:#3E1636;font-size:28px;display:grid;place-items:center}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;display:block}
+.lista{display:grid;gap:22px;margin-top:18px}
+.lista figcaption{margin-top:8px;font-weight:600}
+ul.ogl{list-style:none;margin:0;padding:0}ul.ogl li{padding:12px 0;border-bottom:1px solid #EADCE5}ul.ogl li:last-child{border:0}
+.wyl{font:inherit;font-size:17px;background:none;border:0;color:#E1D2DE;text-decoration:underline;cursor:pointer;padding:0}
+footer{margin-top:70px;color:#D3BCCD;font-size:17px;border-top:1px solid rgba(217,168,74,.3);padding-top:24px}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="logo" href="/"><img src="/logo-kulka.svg" alt="" aria-hidden="true" style="width:1.8em;height:1.8em;vertical-align:-0.58em;margin-right:8px">Agnieszka <i>Nowak</i></a>
+  <button type="button" class="wyl" id="wyloguj" hidden>Wyloguj</button>
+</div>
+
+<!-- WEJŚCIE -->
+<section id="wejscie">
+  <h1>Strefa <i>kursantki</i></h1>
+  <p style="color:#E1D2DE">Miejsce tylko dla osób, które ćwiczą ze mną online. Hasło dostajesz ode mnie po zapisie, razem z linkiem do Zooma.</p>
+  <form class="card" id="f">
+    <label for="haslo">Wpisz hasło</label>
+    <input id="haslo" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required>
+    <label style="font-weight:400;display:flex;gap:10px;align-items:center;margin-top:14px"><input type="checkbox" id="pamietaj" checked style="width:26px;height:26px;margin:0">Zapamiętaj mnie na tym urządzeniu</label>
+    <button class="btn" type="submit">Wejdź</button>
+    <p class="blad" id="blad" role="alert"></p>
+    <p class="m">Nie masz hasła albo nie działa? <a href="https://wa.me/48667913931?text=Dzie%C5%84%20dobry%2C%20prosz%C4%99%20o%20has%C5%82o%20do%20strefy%20kursantki." target="_blank" rel="noopener">Napisz do mnie na WhatsApp</a>.</p>
+  </form>
+</section>
+
+<!-- STREFA (wypełnia się po wpisaniu hasła) -->
+<div id="strefa" hidden></div>
+
+<footer>
+  <p style="margin:0 0 8px">Pomoc: <a href="https://wa.me/48667913931">WhatsApp +48 667 913 931</a></p>
+  <p style="margin:0"><a href="/regulamin.html" style="color:#D3BCCD">Regulamin</a> · <a href="/polityka-prywatnosci.html" style="color:#D3BCCD">Polityka prywatności</a></p>
+</footer>
+</main>
+
+<script>
+var DANE={"s": "JRe0rycS5ZIGQtnln3DgTw==", "iv": "ppEvRKnfDTiagmpC", "n": 250000, "c": "brxK45C+RyzCbXgJhMB4uM6KxQnsv7PC17FcQgpnooz7r3XblzqXftG7+qBaAfJtZjNnAXeP11O6h5tzkwzlnPUTv7D4aYgHdpiII7GbEeF1Govxa4shHM2jaC7mNxau48panYNceo/cQquUiy3khvams4+9t+dWviRiPWyRF1jTU2x03BmKwZ8+c3pqBtbe8ETFReVcAXXhxpEO3eC6o3jwc6U7+lNwy+WONgZatcPQJCMRyb2+h3IPuUSCuPLt0evz9YB1W1Ph+l6raa+n16/Z1oJpGBUmxF2Y0lcNcpKSKvocH7ASta/wHOP/OiiX/ieGvnfq7Xssg3LQy5pO0uYoXXVrnAahhtOtg07a66Plg2ht12E1bCNFhZeExusHcQJ9Z7Pu4Aru00LNiamgDaGqkZPspkAsSYIgAZdjZ0AqmU2ZXsdVhf1GCSePeUTEpsFyTdk+OFzMS0EVRpZJl0YYLhsT9yRmIer9MgEfaC7ETK5BraukDeCVN52QZk4g8FZR4z0i0ILQTbKEt1l9jP0OhCzMWXB47pzMt8KC+0z8SJC/5nSobqDSIDiFFZe4leVYfESkMYpDIb1JL1Pi4CjRuJozLp4KAMcJGKJc7/lyMqakIg94+jZ8RGx1Jpgp2ZItJwhrfAP0bH0GBcwGC2RI+FHLUfWHhKwenX6UaNL9EiAlXRJVMbEwKRRLm4j25jn5bjgi8htrMD78Esq6fQP4q+glTaGTv3MkjFiGEALER6I/gLzZahztDJAbBH0VukBbKkQbK2PRXrwR1bkgpbzmWw4mBYXBfs/xu2rKFGoQ1WDfWsDaba4rMYSuHkxWdgkK9Zb326Jrd6eBnP6XoFtYkMf/CoW5C9vw4MlStapqyeaWAFGp7vFW39juEosKn2JXTZVygv9dktujggNAq0ZCTSfLWmE2DzC62Q5gLUhdH0kiW2hOqTvqgNuzfZ8cwI5ZQxaemowM6XwPVjxHuUw8Az5VR9cdUMGMjZkDVoDNcnXHs8mx4FapAqSJz0ye+kC0VORJBcL/PNp7ca3O8SAUdn/qKsrf6TK0Ie+URaAkVjgs8d3FG/Jj4ApEAoFjFiFxBpG1vqSBO4yALraVqPUGjs/H7kVpDWyY2GXY266HBogD7bN6WooPz/hS3DxLczcSGuv678KzXE4AXLmcEogH5bwg7P/YlJWptQHQcfcyEpBoWNmho33cL9Abat4lAqKG8r5TxQtocoJgUNuG4qL6Q7yjqgZBq6ePb/mpKFBOI+e4688Z2Ug4SVK0ZXGT2YTEFiuSZUzKy1D/hH18M0qe5JalebR1ulnIdjD3pm38iLSj"};
+var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:'https://buy.stripe.com/eVqdRaaSy3Yxfz4f0rfw404'};
+(function(){
+  function b64(s){var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a;}
+  function norm(p){return p.trim().toLowerCase().replace(/\s+/g,'');}
+  async function otworz(haslo){
+    var km=await crypto.subtle.importKey('raw',new TextEncoder().encode(norm(haslo)),'PBKDF2',false,['deriveKey']);
+    var k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(DANE.s),iterations:DANE.n,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+    var t=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(DANE.iv)},k,b64(DANE.c));
+    return JSON.parse(new TextDecoder().decode(t));
+  }
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  function link(href,txt,cls){var a=el('a',cls||'btn',txt);if(/^https:\/\//.test(href)){a.href=href;a.target='_blank';a.rel='noopener';}else{a.setAttribute('aria-disabled','true');}return a;}
+  function ytid(u){var m=String(u||'').match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([A-Za-z0-9_-]{11})/);return m?m[1]:null;}
+  function film(f){
+    var v=ytid(f.link);if(!v)return null;
+    var fig=el('figure');fig.style.margin='0';
+    var b=el('button','film');b.type='button';b.setAttribute('aria-label','Odtwórz film: '+f.tytul);
+    var img=el('img');img.src='https://i.ytimg.com/vi/'+v+'/hqdefault.jpg';img.alt='';img.loading='lazy';
+    var p=el('span',null,'▶');p.setAttribute('aria-hidden','true');b.appendChild(img);b.appendChild(p);
+    b.addEventListener('click',function(){var fr=el('iframe');fr.src='https://www.youtube-nocookie.com/embed/'+v+'?autoplay=1&rel=0';fr.title=f.tytul;fr.allow='autoplay; encrypted-media; picture-in-picture';fr.allowFullscreen=true;b.replaceWith(fr);});
+    fig.appendChild(b);fig.appendChild(el('figcaption',null,f.tytul));return fig;
+  }
+  function sekcja(kicker,tytul,kursywa){var s=el('section','sec');s.appendChild(el('p','kicker',kicker));var h=el('h2',null,tytul+' ');if(kursywa)h.appendChild(el('i',null,kursywa));s.appendChild(h);return s;}
+
+  function pokaz(d){
+    var S=document.getElementById('strefa');S.textContent='';
+    var h=el('h1',null,'Witaj w ');h.appendChild(el('i',null,'strefie'));S.appendChild(h);
+    S.appendChild(el('p',null,d.powitanie||'')).style.color='#E1D2DE';
+
+    if(d.ogloszenia&&d.ogloszenia.length){
+      var c=el('div','card');c.appendChild(el('p','kicker','Ogłoszenia')).style.color='#702648';
+      var ul=el('ul','ogl');d.ogloszenia.forEach(function(o){var li=el('li');li.appendChild(el('b',null,o.data+': '));li.appendChild(document.createTextNode(o.tekst));ul.appendChild(li);});
+      c.appendChild(ul);S.appendChild(c);
+    }
+
+    var s=sekcja('Na żywo','Twoje','zajęcia');
+    (d.grupy||[]).forEach(function(g){
+      var c=el('div','card');c.appendChild(el('p','serif',g.nazwa)).style.fontSize='28px';c.appendChild(el('p','m',g.kiedy));
+      if(g.zoom){c.appendChild(link(g.zoom,'Wejdź na zajęcia (Zoom)'));if(g.haslo_zoom)c.appendChild(el('p','m','Hasło do Zooma: '+g.haslo_zoom)).style.marginTop='10px';}
+      else c.appendChild(link('','Link pojawi się przed startem'));
+      s.appendChild(c);
+    });
+    s.appendChild(el('p',null,'Kliknij 5 minut przed zajęciami. Telefon postaw bokiem, ok. 2 metry od maty. Przyda się mata, koc i poduszka.')).style.cssText='color:#E1D2DE;margin-top:18px';
+    S.appendChild(s);
+
+    var ct=d.cwiczenie_tygodnia;
+    if(ct&&ct.tytul){
+      s=sekcja('Na co dzień','Ćwiczenie','tygodnia');
+      var c2=el('div','card');c2.appendChild(el('p','serif',ct.tytul)).style.fontSize='26px';c2.appendChild(el('p',null,ct.opis||''));
+      var f=film({link:ct.link,tytul:ct.tytul});if(f)c2.appendChild(f);
+      s.appendChild(c2);S.appendChild(s);
+    }
+
+    s=sekcja('Ćwicz w domu','Nagrania','do powtórki');
+    var lista=el('div','lista'),ile=0;
+    (d.nagrania||[]).forEach(function(n){var f=film(n);if(f){lista.appendChild(f);ile++;}});
+    if(ile)s.appendChild(lista);else{var c3=el('div','card');c3.appendChild(el('p',null,'Pierwsze nagrania pojawią się po starcie zajęć. Dam znać w ogłoszeniach.'));s.appendChild(c3);}
+    S.appendChild(s);
+
+    if(d.materialy&&d.materialy.length){
+      s=sekcja('Do pobrania','Materiały','dla Ciebie');var c4=el('div','card');
+      d.materialy.forEach(function(m){c4.appendChild(link(m.link,m.tytul,'btn jasny'));});s.appendChild(c4);S.appendChild(s);
+    }
+
+    s=sekcja('Razem','Nasz','krąg');
+    var c5=el('div','card');c5.appendChild(el('p',null,(d.krag&&d.krag.spotkanie)||''));
+    if(d.krag&&d.krag.whatsapp_grupa)c5.appendChild(link(d.krag.whatsapp_grupa,'Dołącz do naszej grupy na WhatsApp'));
+    var an=el('a','btn jasny','Jak Ci się ćwiczyło? (anonimowa ankieta)');an.href='/ankieta.html';c5.appendChild(an);
+    s.appendChild(c5);S.appendChild(s);
+
+    s=sekcja('Twój karnet','Ćwicz','dalej');
+    var c6=el('div','card');c6.appendChild(el('p',null,'Kończy Ci się karnet? Kup kolejny tutaj. Zajęcia odwołujesz do 20:00 dzień wcześniej.'));
+    c6.appendChild(link(PLATNOSCI.karnet,'Karnet na 4 zajęcia – 220 zł'));
+    c6.appendChild(link(PLATNOSCI.wejscie,'Jedno wejście – 60 zł','btn jasny'));
+    s.appendChild(c6);S.appendChild(s);
+
+    document.getElementById('wejscie').hidden=true;S.hidden=false;document.getElementById('wyloguj').hidden=false;
+  }
+
+  var KLUCZ='strefa-haslo';
+  document.getElementById('f').addEventListener('submit',async function(e){
+    e.preventDefault();var p=document.getElementById('haslo').value,err=document.getElementById('blad');err.textContent='';
+    try{var d=await otworz(p);if(document.getElementById('pamietaj').checked)try{localStorage.setItem(KLUCZ,p)}catch(x){}pokaz(d);window.scrollTo(0,0);}
+    catch(x){err.textContent='To hasło nie pasuje. Sprawdź, czy nie ma literówki, albo napisz do mnie.';}
+  });
+  document.getElementById('wyloguj').addEventListener('click',function(){try{localStorage.removeItem(KLUCZ)}catch(x){}location.reload();});
+  try{var z=localStorage.getItem(KLUCZ);if(z)otworz(z).then(pokaz).catch(function(){localStorage.removeItem(KLUCZ)});}catch(x){}
+})();
+</script>
+</body>
+</html>
