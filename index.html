@@ -172,6 +172,16 @@ section[id]{padding-left:20px!important;padding-right:20px!important}
 .karta-foto{max-width:420px}
 .moje-zdjecie.karta-foto figcaption{font-size:36px}
 .karta-foto .chip-foto{position:absolute;left:50%;transform:translateX(-50%);top:18px;background:#fff;color:#702648;font-size:15px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap}
+
+/* AUDYT 21.12 */
+.rolka-foto{aspect-ratio:4/5;cursor:default}
+.tylko-tel{display:none}@media (max-width:700px){.tylko-tel{display:inline}}
+.of-pod{white-space:nowrap}
+@media (max-width:700px){
+.of-pod{font-size:17px}
+#opinie-lista{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding-bottom:10px;margin-right:-20px;padding-right:20px}
+#opinie-lista>figure{flex:0 0 84%;scroll-snap-align:start}
+}
 header{background:#FBF6EE!important}
 @media (min-width:901px){header video.bgvid{left:auto!important;right:0!important;width:48%!important}}
 @media (max-width:900px){header .bgvid{display:none!important}}
@@ -227,7 +237,7 @@ header{background:#FBF6EE!important}
 <section class="liczby" aria-label="W liczbach"><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>7500+</b><span>godzin prowadzenia zajęć</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg><b>2000+</b><span>kobiet na moich zajęciach</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4-2.5-8-6-8-10.5A4.5 4.5 0 0 1 12 8a4.5 4.5 0 0 1 8 2.5C20 15 16 18.5 12 21z"/></svg><b>6 lat</b><span>z seniorami w UTW i klubach seniora</span></div><div class="liczba"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#702648" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg><b>5,0 ★</b><span>w Google (113 opinii)</span></div></section>
 <!-- ROLKA: gdy będzie film rolka-gong.mp4 (pion, do 30 s), podmienić zdjęcie na film z dźwiękiem po kliknięciu -->
 <section class="rolka" id="rolka">
-  <div class="rolka-film"><img src="agnieszka-przy-gongu.jpg" alt="Agnieszka Nowak gra na gongu" loading="lazy" width="750" height="1000"></div>
+  <div class="rolka-film rolka-foto"><img src="gongi-3.jpg" alt="Koncert gongów: uczestniczki odpoczywają w chustach przy dźwięku gongu" loading="lazy" width="800" height="800"></div>
   <div>
     <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Gongi i oddech</p>
     <h2 class="serif" style="margin:16px 0 16px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Posłuchaj, jak <span style="font-style:italic;color:#702648">brzmi spokój</span></h2>
@@ -357,7 +367,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <section id="opinie" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
   <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Opinie</p>
   <h2 class="serif" style="margin:16px 0 32px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Co mówią <span style="font-style:italic;color:#702648">kursantki</span></h2>
-  <p style="margin:-16px 0 28px;color:#6E5A66;font-size:17px">Opinie o moich zajęciach jogi w Koszalinie, ze szkoły Nataraja, którą prowadzę. W Google: 5,0 ★ (113 opinii).</p>
+  <p style="margin:-16px 0 28px;color:#6E5A66;font-size:17px">Opinie o moich zajęciach jogi w Koszalinie, ze szkoły Nataraja, którą prowadzę. W Google: 5,0 ★ (113 opinii). <span class="tylko-tel">Przesuń w bok →</span></p>
   <div id="opinie-lista" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
 <figure style="margin:0;background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><blockquote class="serif" style="margin:0;font-size:21px;line-height:1.45">„Zajęcia grupowe – zdrowy kręgosłup, prowadzone przez Panią Agnieszkę z ogromną uważnością i właściwym doborem ćwiczeń.”</blockquote><div class="op-kto"><span class="op-kolko" aria-hidden="true">MP</span><figcaption style="margin-top:14px;color:#76546C">M. P. · <a href="https://g.page/r/CYVsHOCaca1xEBM" target="_blank" rel="noopener" style="color:#76546C">opinia z Google o zajęciach z Agnieszką Nowak</a></figcaption></div></figure>
 <figure style="margin:0;background:#FFFFFF;color:#3E1636;border-radius:24px;padding:26px"><blockquote class="serif" style="margin:0;font-size:21px;line-height:1.45">„Uczęszczam na jogę drugi rok i widzę, jak poprawiła się moja sprawność. Zajęcia są ciekawe i dostosowane do możliwości kursantów. Agnieszka prowadzi zajęcia z pasją.”</blockquote><div class="op-kto"><span class="op-kolko" aria-hidden="true">L</span><figcaption style="margin-top:14px;color:#76546C">Lila · <a href="https://g.page/r/CYVsHOCaca1xEBM" target="_blank" rel="noopener" style="color:#76546C">opinia z Google o zajęciach z Agnieszką Nowak</a></figcaption></div></figure>
@@ -436,7 +446,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <!-- POWITANIE -->
 <section id="powitanie" style="max-width:1000px;margin:0 auto;padding:110px 32px 0;text-align:center">
   <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na powitanie</p>
-  <img src="agnieszka-portret-pion.jpg" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="800" height="1068" loading="lazy" style="display:block;width:min(260px,70vw);height:auto;margin:26px auto 0;border-radius:200px 200px 24px 24px;border:4px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.15)">
+  <img src="morze-wojownik.jpg" alt="Agnieszka Nowak w pozycji wojownika na plaży o zachodzie słońca" width="480" height="600" loading="lazy" style="display:block;width:min(260px,70vw);height:auto;margin:26px auto 0;border-radius:200px 200px 24px 24px;border:4px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.15)">
   <h2 class="serif reveal" style="margin:16px 0 28px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Dzień dobry, jestem Agnieszka</h2>
   <div id="powitanie-film" hidden style="max-width:640px;margin:0 auto 32px"></div>
   <p class="serif" style="margin:0 auto;max-width:720px;font-size:clamp(22px,3.2vw,28px);line-height:1.4;color:#4A3442">„Cieszę się, że tu jesteś. Nieważne, ile masz lat i gdzie mieszkasz. Zaczniemy spokojnie, od oddechu, w Twoim tempie. Po polsku, jak w domu.”</p>
