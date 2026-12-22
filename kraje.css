@@ -1,0 +1,55 @@
+/* Wspólny styl podstron dla krajów: Irlandia, Anglia */
+*{box-sizing:border-box}
+body{margin:0;background:#FBF6EE;color:#4A3442;font:19px/1.6 'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:#702648}
+a:focus-visible,summary:focus-visible{outline:3px solid #702648;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+.gora{position:sticky;top:0;z-index:5;background:rgba(251,246,238,.95);border-bottom:1px solid rgba(217,168,74,.3)}
+.gora .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.napis{display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap;font-size:26px}
+.napis img{width:44px;height:44px}
+.napis span{background:#FBE3A0;border-radius:4px;padding:0 .3em}
+.napis b{font-weight:800;letter-spacing:-.04em;color:#702648}
+.napis i{font-style:normal;font-weight:300;text-transform:uppercase;color:#9C7319;margin-left:.2em}
+.btn{display:inline-block;background:#F6C448;color:#702648;text-decoration:none;font-weight:600;border-radius:999px;padding:16px 28px}
+.btn:hover{background:#702648;color:#fff}
+.btn.maly{padding:11px 20px;white-space:nowrap}
+.btn.obrys{background:none;border:2px solid #D9A84A;color:#4A3442}
+.btn.obrys:hover{background:#fff;color:#702648}
+.start{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:64px;padding-bottom:20px}
+.start img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 28px 28px;border:3px solid #F6C448}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:400;color:#702648;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,66px);margin:0 0 24px}
+h2{font-size:clamp(30px,4.5vw,44px);margin:0 0 22px}
+h3{font-size:25px;margin:0 0 8px}
+p{margin:0 0 18px}
+.lead{font-size:21px}
+.przyciski{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+section{padding:64px 0 0}
+.fakty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0}
+.fakty div,.karta{background:#fff;border-radius:24px;padding:26px}
+.fakty dt{font-size:16px;color:#6E5A66}
+.fakty dd{margin:4px 0 0;font-size:18px;color:#5C3A52}
+.fakty dd b{display:block;font-size:25px;line-height:1.25;color:#3E1636}
+.karty{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.karta p:last-child{margin:0}
+.cwiczenie{background:#702648;color:#fff;border-radius:28px;padding:clamp(26px,5vw,48px)}
+.cwiczenie h2{color:#F6C448}
+.cwiczenie ol{margin:0 0 18px;padding-left:1.3em}
+.cwiczenie li{margin-bottom:10px}
+.cwiczenie p:last-child{margin:0;font-size:17px}
+details{border-top:1px solid rgba(217,168,74,.55);padding:20px 0}
+details:last-of-type{border-bottom:1px solid rgba(217,168,74,.55)}
+summary{cursor:pointer;font-size:20px;font-weight:600;color:#3E1636}
+details p{margin:12px 0 0}
+footer{margin-top:72px;border-top:1px solid rgba(217,168,74,.4);padding:36px 0 48px;font-size:17px}
+footer a{display:inline-block;padding:8px 0;margin-right:22px}
+@media (max-width:760px){
+.wrap{padding-left:20px;padding-right:20px}
+.napis{font-size:19px;gap:4px}.napis img{width:34px;height:34px}
+.start{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:36px}
+.start img{max-width:320px;margin:0 auto}
+.fakty,.karty{grid-template-columns:minmax(0,1fr)}
+.przyciski .btn{width:100%;text-align:center}
+section{padding-top:52px}}
