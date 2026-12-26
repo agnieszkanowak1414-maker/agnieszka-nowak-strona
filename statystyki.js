@@ -1,6 +1,6 @@
 // Baner cookies i statystyki dla całej strony. Google Analytics ładuje się dopiero po zgodzie.
 (function(){
-  var GA_ID=''; // identyfikator pomiaru z Google Analytics, np. G-XXXXXXXXXX. Puste = statystyki wyłączone.
+  var GA_ID='G-LBSP2Y1Q3K'; // identyfikator pomiaru z Google Analytics. Puste = statystyki wyłączone.
   var K='zgoda-cookies', wlaczone=false;
 
   function wlaczStatystyki(){
