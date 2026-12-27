@@ -249,6 +249,20 @@ header{background:#FBF6EE!important}
         <label style="display:flex;gap:12px;align-items:center;border:2px solid #D9A84A;border-radius:16px;padding:16px;cursor:pointer;font-size:18px"><input type="radio" name="zp-opcja" value="wejscie" checked style="width:22px;height:22px"><span><b>Jedno spotkanie</b><br>60 zł (ok. 14 € / 12 £)</span></label>
         <label style="display:flex;gap:12px;align-items:center;border:2px solid #D9A84A;border-radius:16px;padding:16px;cursor:pointer;font-size:18px"><input type="radio" name="zp-opcja" value="karnet" style="width:22px;height:22px"><span><b>Karnet na 4 spotkania</b><br>220 zł (ok. 52 € / 44 £)<br>ważny 4 tygodnie od pierwszych zajęć</span></label>
       </div>
+      <div style="margin-bottom:18px">
+        <label for="z-skad" style="display:block;margin-bottom:8px;font-size:18px"><b>Skąd się o mnie dowiedziałaś?</b> <span style="font-size:16px;color:#5C3A52">(możesz pominąć)</span></label>
+        <select id="z-skad" style="font:inherit;font-size:18px;width:100%;padding:14px 16px;border:2px solid #D9A84A;border-radius:16px;background:#fff;color:#3E1636">
+          <option value="">Wybierz</option>
+          <option value="facebook">Z Facebooka</option>
+          <option value="instagram">Z Instagrama</option>
+          <option value="google">Z wyszukiwarki Google</option>
+          <option value="blog">Z wpisu na blogu</option>
+          <option value="polecenie">Od znajomej lub z rodziny</option>
+          <option value="szkola">Ze szkoły jogi Nataraja</option>
+          <option value="klub">Z klubu seniora lub grupy polonijnej</option>
+          <option value="inaczej">Inaczej</option>
+        </select>
+      </div>
       <label style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#5C3A52;margin-bottom:10px"><input id="z-zgoda" type="checkbox" style="width:22px;height:22px;flex:none;margin-top:2px"><span>Akceptuję <a href="regulamin.html" style="color:#3E1636">regulamin</a> i <a href="polityka-prywatnosci.html" style="color:#3E1636">politykę prywatności</a>.</span></label>
       <label style="display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.45;color:#5C3A52"><input id="z-start" type="checkbox" style="width:22px;height:22px;flex:none;margin-top:2px"><span>Proszę o rozpoczęcie zajęć przed upływem 14 dni na odstąpienie od umowy. Wiem, że po odbyciu wszystkich opłaconych zajęć tracę prawo odstąpienia.</span></label>
       <p id="z-blad" role="alert" style="margin:10px 0 0;color:#A3264B;font-weight:600;min-height:1.2em"></p>
@@ -684,7 +698,11 @@ var GRAFIK={
     if(!wybor){e.textContent='Wybierz, proszę, termin.';return}
     if(!document.getElementById('z-zgoda').checked||!document.getElementById('z-start').checked){e.textContent='Zaznacz, proszę, obie zgody.';return}
     var op=document.querySelector('input[name="zp-opcja"]:checked').value;
-    location.href=PLATNOSCI[op]+'?client_reference_id='+encodeURIComponent(wybor.kod);
+    // Do Stripe trafia np. sr-2027-01-13_skad-facebook_link-film-a. Oznaczenie linku czytamy z adresu, niczego nie zapisujemy na urządzeniu.
+    var q=new URLSearchParams(location.search), skad=document.getElementById('z-skad').value;
+    var link=(q.get('z')||q.get('utm_content')||q.get('utm_source')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,60);
+    var kod=wybor.kod+(skad?'_skad-'+skad:'')+(link?'_link-'+link:'');
+    location.href=PLATNOSCI[op]+'?client_reference_id='+encodeURIComponent(kod);
   });
 })();
 </script>
