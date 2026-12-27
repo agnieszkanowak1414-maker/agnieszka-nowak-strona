@@ -162,6 +162,14 @@ section[id]{padding-left:20px!important;padding-right:20px!important}
 .moje-zdjecie.karta-foto figcaption{font-size:30px}
 .karta-foto .chip-foto{position:absolute;left:50%;transform:translateX(-50%);top:18px;background:#fff;color:#702648;font-size:15px;font-weight:600;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap}
 
+/* CERTYFIKATY */
+.cert-siatka{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cert-k{display:flex;flex-direction:column;background:#fff;border-radius:20px;padding:12px 12px 16px;text-decoration:none;color:#3E1636;border:1px solid rgba(217,168,74,.35)}
+.cert-k img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#FBF6EE;border-radius:12px}
+.cert-k b{margin-top:12px;font-size:18px;line-height:1.25}.cert-k span{margin-top:3px;font-size:16px;color:#6E5A66}
+@media (max-width:900px){.cert-siatka{grid-template-columns:1fr 1fr;gap:10px}}
+@media (max-width:700px){#certyfikaty{padding-top:76px!important}.cert-k{padding:8px 8px 14px}.cert-k b{font-size:17px}}
+
 /* AUDYT 21.12 */
 .rolka-foto{aspect-ratio:4/5;cursor:default}
 .tylko-tel{display:none}@media (max-width:700px){.tylko-tel{display:inline}}
@@ -195,6 +203,7 @@ header{background:#FBF6EE!important}
       <a href="#jak-dolaczyc" class="tylko-komp">Jak dołączyć</a>
       <a href="#pytania">Pytania</a>
       <a href="#droga">O mnie</a>
+      <a href="#certyfikaty">Certyfikaty</a>
       <a href="#w-polsce" class="tylko-komp">W Polsce</a>
       <a href="#prezent">Voucher</a>
       <a href="blog/">Blog</a>
@@ -210,7 +219,7 @@ header{background:#FBF6EE!important}
   <div id="top" style="max-width:1240px;margin:0 auto;padding:72px 32px 112px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-end;position:relative;z-index:1">
     <div class="rise" style="flex:999 1 560px;min-width:0">
       <p style="margin:0 0 24px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Joga w Twoim tempie · online, po polsku</p>
-      <h1 style="margin:0;font-size:clamp(44px,7vw,96px);line-height:1.12;font-weight:500;letter-spacing:-.03em"><span class="podswietl-tekst">Joga online na <span class="serif gold" style="font-style:italic;font-weight:400">ból pleców</span>, zmęczenie i stres.</span></h1>
+      <h1 style="margin:0;font-size:clamp(44px,7vw,96px);line-height:1.26;font-weight:500;letter-spacing:-.03em"><span class="podswietl-tekst">Joga online na <span class="serif gold" style="font-style:italic;font-weight:400">ból pleców</span>, zmęczenie i stres.</span></h1>
       <p style="margin:36px 0 0;max-width:600px;font-size:21px;color:#6E5A66"><strong style="font-weight:700;color:#3E1636">Bolą Cię plecy, źle śpisz, a dla siebie wciąż nie masz czasu?</strong> Weź jedną godzinę w tygodniu tylko dla siebie. Ćwiczysz ze mną <strong style="font-weight:700;color:#3E1636">na żywo przez Zoom</strong>, w swoim domu, w Polsce albo za granicą. W grupie jest <strong style="font-weight:700;color:#3E1636">najwyżej 8 osób</strong>, więc widzę Cię na ekranie i podpowiadam, jak ćwiczyć wygodnie.</p>
       <p style="margin:22px 0 0;font-size:18px;color:#702648;font-weight:600">Środa 10:00 (9:00 w UK i Irlandii) od 13 stycznia 2027 · od 60 zł / ok. 14 € / 12 £ · niedziela: zapisy na listę</p>
       <p style="margin:10px 0 0;font-size:16px;color:#6E5A66">Nie musisz być rozciągnięta ani znać jogi. Najchętniej ćwiczą ze mną kobiety 50+ i 60+.</p>
@@ -379,6 +388,20 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
   </div>
 </section>
 </div>
+
+<!-- CERTYFIKATY -->
+<section id="certyfikaty" style="max-width:1240px;margin:0 auto;padding:110px 32px 0">
+  <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Certyfikaty</p>
+  <h2 class="serif" style="margin:16px 0 14px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Moje dyplomy <span style="font-style:italic;color:#702648">i&nbsp;szkolenia</span></h2>
+  <p style="margin:0 0 28px;max-width:640px;font-size:19px;color:#6E5A66">Sprawdź, u kogo ćwiczysz. Każdy dokument możesz powiększyć i&nbsp;przeczytać.</p>
+  <div class="cert-siatka">
+<a class="cert-k" href="kwalifikacje.html"><img src="certyfikaty/nauczyciel-jogi-200h-m.jpg?v=2" alt="Dokument Agnieszki Nowak: Nauczycielka jogi, dyplom, 200 godzin" width="720" height="540" loading="lazy"><b>Nauczycielka jogi</b><span>dyplom, 200 godzin</span></a>
+<a class="cert-k" href="kwalifikacje.html"><img src="certyfikaty/medytacja-m.jpg?v=2" alt="Dokument Agnieszki Nowak: Medytacja, kurs nauczycielski" width="720" height="509" loading="lazy"><b>Medytacja</b><span>kurs nauczycielski</span></a>
+<a class="cert-k" href="kwalifikacje.html"><img src="certyfikaty/pranajama-m.jpg?v=2" alt="Dokument Agnieszki Nowak: Praca z oddechem, kurs nauczycielski" width="720" height="509" loading="lazy"><b>Praca z oddechem</b><span>kurs nauczycielski</span></a>
+<a class="cert-k" href="kwalifikacje.html"><img src="certyfikaty/joga-nidra-m.jpg?v=2" alt="Dokument Agnieszki Nowak: Joga nidra, głęboki relaks" width="720" height="509" loading="lazy"><b>Joga nidra</b><span>głęboki relaks</span></a>
+</div>
+  <div style="margin-top:28px"><a href="kwalifikacje.html" style="display:inline-block;background:#F6C448;color:#702648;text-decoration:none;padding:18px 30px;border-radius:999px;font-weight:600;font-size:18px">Zobacz wszystkie certyfikaty</a></div>
+</section>
 
 <!-- POWITANIE -->
 <section id="powitanie" style="max-width:1000px;margin:0 auto;padding:110px 32px 0;text-align:center">
