@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://agnieszka-nowak.pl/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://agnieszka-nowak.pl/og-obrazek.jpg</image:loc></image:image>
     <image:image><image:loc>https://agnieszka-nowak.pl/agnieszka-portret-pion.jpg</image:loc></image:image>
     <image:image><image:loc>https://agnieszka-nowak.pl/droga-sala.jpg</image:loc></image:image>
@@ -41,6 +41,6 @@
   </url>
   <url>
     <loc>https://agnieszka-nowak.pl/kwalifikacje.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
