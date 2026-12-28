@@ -53,3 +53,5 @@ footer a{display:inline-block;padding:8px 0;margin-right:22px}
 .fakty,.karty{grid-template-columns:minmax(0,1fr)}
 .przyciski .btn{width:100%;text-align:center}
 section{padding-top:52px}}
+#pasek{display:none}
+@media (max-width:700px){#pasek{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:#481B3E}#pasek a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:50px;border-radius:999px;font:700 18px 'Inter Tight',system-ui,sans-serif;text-decoration:none;white-space:nowrap}#pasek .p-zapis{flex:1;background:#F6C448;color:#481B3E}#pasek .p-wa{padding:0 18px;border:1px solid rgba(255,255,255,.6);color:#fff;font-weight:600;font-size:16px}body{padding-bottom:68px}#pasek.ukryty,body:has(#cookies[style*="display: block"]) #pasek{display:none}}
