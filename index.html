@@ -204,7 +204,13 @@ h3.serif{font-weight:400!important;letter-spacing:-.01em}
 #top .h-opis strong,#top .h-kiedy{font-weight:600!important}
 header .bgvid,header .nakladka,header>.breathe{display:none!important}
 header{background:#FBF6EE!important}
-.moje-zdjecie.karta-foto{max-width:440px;flex-basis:400px!important;align-self:flex-start!important;box-shadow:0 30px 60px rgba(112,38,72,.28)}
+/* Agnieszka wychodzi z luku */
+.z-luku{position:relative;overflow:visible!important;flex:1 1 400px;align-self:flex-start;max-width:430px;width:100%;aspect-ratio:430/590;margin:0}
+.z-luku .luk{position:absolute;left:0;right:0;bottom:0;height:76%;border-radius:50% 50% 28px 28px/47% 47% 28px 28px;background:radial-gradient(circle at 50% 32%,#8E3D63 0%,#702648 48%,#4A1A35 100%);border:4px solid #F6C448;box-sizing:border-box;box-shadow:0 34px 60px rgba(74,26,53,.34)}
+.z-luku .postac{position:absolute;left:4px;right:4px;bottom:4px;top:0;clip-path:inset(-60px -4px 0 -4px round 0 0 28px 28px)}
+.z-luku .postac img{position:absolute;left:4%;top:0;width:92%;height:auto;filter:drop-shadow(0 8px 10px rgba(30,8,20,.3))}
+.z-luku .postac::after{content:"";position:absolute;left:0;right:0;bottom:0;height:24%;border-radius:0 0 24px 24px;background:linear-gradient(to top,rgba(62,22,54,.92),rgba(62,22,54,0))}
+.z-luku figcaption{position:absolute;left:0;right:0;bottom:24px;text-align:center;font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-size:32px;line-height:1;color:#F6C448}
 /* zwykly tekst: Source Sans 3, z tej samej rodziny co naglowki */
 strong,b{font-weight:600!important}
 .liczba b{font-weight:300!important}
@@ -253,7 +259,7 @@ summary{font-family:'Source Serif 4',Georgia,serif;font-weight:400!important;fon
       <p style="margin:12px 0 0;max-width:520px;font-size:16px;line-height:1.45;color:#5C3A52">Bez abonamentu. Coś wypadnie? Napisz do 20:00 dnia przed, a przeniesiemy zajęcia.</p>
       <p style="margin:22px 0 0;max-width:560px;font-size:18px;line-height:1.5;color:#5C3A52">Znam to z własnego życia: ponad 40 lat za biurkiem i bolący kręgosłup. Najchętniej ćwiczą ze mną kobiety 50+ i 60+. <a href="#za-granica" style="color:#702648">Sprawdź, czy to dla Ciebie</a></p>
     </div>
-    <figure class="moje-zdjecie karta-foto" style="flex:1 1 340px;align-self:flex-end"><img src="agnieszka-portret-luk.jpg" fetchpriority="high" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="680" height="850"><figcaption>Agnieszka Nowak</figcaption></figure>
+    <figure class="moje-zdjecie z-luku"><div class="luk" aria-hidden="true"></div><div class="postac"><img src="agnieszka-z-luku.webp" fetchpriority="high" alt="Agnieszka Nowak, nauczycielka jogi, uśmiechnięta, z dłońmi złożonymi przed sobą" width="875" height="1344"></div><figcaption>Agnieszka Nowak</figcaption></figure>
   </div>
 </header>
 
