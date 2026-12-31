@@ -204,26 +204,13 @@ h3.serif{font-weight:400!important;letter-spacing:-.01em}
 #top .h-opis strong,#top .h-kiedy{font-weight:600!important}
 header .bgvid,header .nakladka,header>.breathe{display:none!important}
 header{background:#FBF6EE!important}
-.moje-zdjecie.karta-foto{border:0;border-radius:28px;box-shadow:none;max-width:460px;flex-basis:420px!important;align-self:flex-start!important;margin-top:34px}
-.moje-zdjecie.karta-foto figcaption{display:none}
-@media (max-width:700px){#top h1{font-size:46px!important;line-height:1.06!important}}
+.moje-zdjecie.karta-foto{max-width:440px;flex-basis:400px!important;align-self:flex-start!important;box-shadow:0 30px 60px rgba(112,38,72,.28)}
 /* zwykly tekst: Source Sans 3, z tej samej rodziny co naglowki */
-strong,b,.h-kiedy{font-weight:600!important}
-.serif b,b.serif,.liczba b{font-weight:300!important}
+strong,b{font-weight:600!important}
+.liczba b{font-weight:300!important}
 b.serif{font-weight:400!important}
 summary{font-family:'Source Serif 4',Georgia,serif;font-weight:400!important;font-size:23px!important;letter-spacing:-.01em}
-#cookies-baner,#cookies{font-family:'Source Sans 3',system-ui,sans-serif}
-/* duze, spokojne zdjecia */
-.duze-foto{position:relative;margin:100px 0 0;height:min(92vh,860px);overflow:hidden;background:#2A1C22}
-.duze-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.duze-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,20,32,0) 55%,rgba(42,20,32,.62) 100%)}
-.duze-foto figcaption{position:absolute;z-index:1;left:0;right:0;bottom:clamp(36px,6vh,64px);padding:0 28px;text-align:center;color:#FFFDF9;font-size:clamp(36px,5vw,68px);line-height:1.08}
-@media (min-width:701px){.duze-foto{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#FBF6EE;height:min(100vh,900px)}.duze-foto::after{display:none}.duze-foto img{order:2;height:100%;min-height:0;object-position:50% 45%}.duze-foto figcaption{position:static;order:1;text-align:left;color:#3E1636;padding:0 clamp(32px,6vw,96px);font-size:clamp(44px,5.4vw,84px);line-height:1.04}.duze-foto figcaption i{display:block;color:#702648}}
-#droga .foto-spokojne{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;transform:none!important}
-.foto-spokojne{display:block;width:100%;height:auto;margin-top:36px;border-radius:24px}
-#droga>div:first-child{flex:1 1 480px!important}#droga>div:last-child{flex:1 1 460px!important}
-#powitanie .foto-spokojne{aspect-ratio:4/3;object-fit:cover;object-position:50% 38%;margin-bottom:40px}
-@media (max-width:700px){.duze-foto{height:auto;aspect-ratio:3/4}.duze-foto figcaption{bottom:30px}#droga{padding-left:20px!important;padding-right:20px!important}#powitanie{padding-left:20px!important;padding-right:20px!important}#powitanie .foto-spokojne{aspect-ratio:4/5}}
+@media (max-width:700px){#top h1{font-size:46px!important;line-height:1.06!important}}
 </style>
 </head>
 <body>
@@ -406,7 +393,9 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 </section>
 
 <!-- PAS ZE ZDJĘCIEM -->
-<figure class="duze-foto"><img src="duze-wojownik-pion.jpg" alt="Agnieszka Nowak w pozycji wojownika na plaży nad Bałtykiem, słońce za plecami" width="1440" height="1920" loading="lazy"><figcaption class="serif">Ciało nie ma daty ważności, <i>ma tylko swoje tempo.</i></figcaption></figure>
+<div class="pas-morze" role="img" aria-label="Zachód słońca nad Bałtykiem">
+  <p class="serif">„Ciało nie ma daty ważności,<br>ma tylko swoje tempo.”<span>Agnieszka Nowak</span></p>
+</div>
 
 <!-- DROGA -->
 <div style="background:#FFFFFF">
@@ -414,17 +403,20 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
   <div style="flex:1 1 320px">
     <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Moja droga</p>
     <h2 class="serif reveal" style="margin:16px 0 0;font-size:clamp(36px,7vw,64px);line-height:1.02">Nie zaczynałam<br>jako ekspertka.</h2>
-    <img class="foto-spokojne" src="duze-agnieszka-i-pies.jpg" alt="Agnieszka Nowak ćwiczy na plaży o zachodzie słońca, obok siedzi biały pies" width="1400" height="1381" loading="lazy">
+    <img src="droga-sala.jpg" alt="Joga w chustach w mojej szkole – ćwiczenie odwrócone, tu zaczęła się moja własna droga" width="640" height="800" loading="lazy" style="margin-top:36px;width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:160px 160px 18px 18px;border:2px solid #D9A84A;display:block">
   </div>
   <div style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px;font-size:20px">
     <p style="margin:0">Ponad 40 lat spędziłam za biurkiem. Na pierwszych zajęciach jogi nie umiałam spokojnie oddychać, przewracałam się na jednej nodze, <strong style="font-weight:700;color:#3E1636">bolał mnie kręgosłup</strong>. Przyszedł dzień, gdy wiedziałam, że nie chcę spędzić kolejnych 10 lat w tym samym miejscu. Tak powstała <strong style="font-weight:700;color:#3E1636">moja szkoła jogi</strong>, a joga od ponad 10 lat jest częścią mojego życia.</p>
     <p style="margin:0">Dziś jestem przedsiębiorczynią i nauczycielką jogi. Najbardziej <strong style="font-weight:700;color:#3E1636">kocham pracę z seniorami</strong>, bo są bardzo świadomi swojego ciała. Ale warto zrozumieć to wcześniej i poczuć, że można <strong style="font-weight:700;color:#3E1636">wstawać rano z większą lekkością</strong>. <strong style="font-weight:700;color:#3E1636">Ty też możesz.</strong> Wystarczy wiedzieć, po co to robisz.</p>
     <p style="margin:0">Uczę się cały czas: jogi, oddechu, medytacji i relaksu. <a href="kwalifikacje.html" style="color:#702648;font-weight:600">Zobacz moje kwalifikacje i certyfikaty</a></p>
-    
+    <figure style="margin:14px 0 0;max-width:560px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><div style="overflow:hidden;box-sizing:border-box;border-radius:120px 120px 18px 18px;border:2px solid #D9A84A"><img src="joga-w-miescie-agnieszka-nowak.jpg" alt="Agnieszka Nowak, nauczycielka jogi, ćwiczy w mieście przed lustrzaną rzeźbą serca" width="720" height="900" loading="lazy" style="display:block;width:100%;height:auto"></div><div style="overflow:hidden;box-sizing:border-box;border-radius:120px 120px 18px 18px;border:2px solid #D9A84A"><img src="joga-pozycja-trojkata-agnieszka-nowak.jpg" alt="Agnieszka Nowak pokazuje jogę w pozycji trójkąta, na ulicy przy budynku z czerwonej cegły" width="720" height="900" loading="lazy" style="display:block;width:100%;height:auto"></div></div>
+      <figcaption style="margin-top:12px;font-size:18px;color:#6E5A66">Joga zmieści się wszędzie, nawet w zimowej kurtce na spacerze.</figcaption>
+    </figure>
     
     <div id="wartosci" style="margin-top:26px">
       <p style="margin:0 0 14px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na czym mi zależy</p>
-      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez pośpiechu i bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li></ul>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 26px"><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Społeczność</b><br><span style="font-size:18px;color:#6E5A66">Ćwiczymy razem, w małej grupie. Znamy się z imienia i wspieramy się nawzajem.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Bezpieczeństwo</b><br><span style="font-size:18px;color:#6E5A66">Łagodne ćwiczenia dopasowane do Twojego ciała. Bez pośpiechu i bez porównywania.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Spokój</b><br><span style="font-size:18px;color:#6E5A66">Oddech, cisza i godzina tylko dla siebie. Po zajęciach łatwiej zasnąć i odpuścić.</span></span></li><li style="display:flex;gap:14px;align-items:flex-start"><img src="logo-kulka.svg" alt="" aria-hidden="true" width="30" height="30" style="flex:none;margin-top:2px"><span><b class="serif" style="font-weight:400;font-size:24px;color:#702648">Równowaga i rozwój</b><br><span style="font-size:18px;color:#6E5A66">Małymi krokami. Z tygodnia na tydzień czujesz się pewniej i silniej.</span></span></li><li style="display:flex;justify-content:center"><figure class="karta-oddech"><img src="morze-drzewo.jpg" loading="lazy" alt="Agnieszka Nowak w pozycji drzewa na wydmie nad Bałtykiem o zachodzie słońca" width="720" height="900"><figcaption>Oddech</figcaption></figure></li></ul>
     </div>
   </div>
 </section>
@@ -450,7 +442,7 @@ var PLATNOSCI={wejscie:'https://buy.stripe.com/14AcN60dU66F9aG6tVfw403', karnet:
 <!-- POWITANIE -->
 <section id="powitanie" style="max-width:1000px;margin:0 auto;padding:110px 32px 0;text-align:center">
   <p style="margin:0;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#702648">Na powitanie</p>
-  <img class="foto-spokojne" src="duze-siegam-slonca.jpg" alt="Agnieszka Nowak w wykroku na plaży, z rękami wyciągniętymi do słońca" width="1400" height="1455" loading="lazy">
+  <img src="morze-wojownik.jpg" alt="Agnieszka Nowak w pozycji wojownika na plaży o zachodzie słońca" width="480" height="600" loading="lazy" style="display:block;width:min(260px,70vw);height:auto;margin:26px auto 0;border-radius:200px 200px 24px 24px;border:4px solid #F6C448;box-shadow:0 18px 40px rgba(112,38,72,.15)">
   <h2 class="serif reveal" style="margin:16px 0 28px;font-size:clamp(34px,6.5vw,56px);line-height:1.05">Dzień dobry, jestem Agnieszka</h2>
   <div id="powitanie-film" hidden style="max-width:640px;margin:0 auto 32px"></div>
   <p class="serif" style="margin:0 auto;max-width:720px;font-size:clamp(22px,3.2vw,28px);line-height:1.4;color:#4A3442">„Cieszę się, że tu jesteś. Nieważne, ile masz lat i gdzie mieszkasz. Zaczniemy spokojnie, od oddechu, w Twoim tempie. Po polsku, jak w domu.”</p>
